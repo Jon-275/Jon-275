@@ -14,8 +14,6 @@ Here are a few things I've been working on lately.
 
 ---
 
-I enjoy spending time with my family and our dog, Archie. We're learning to surf in the icy waters of Northern California.
+Outside of work I enjoy spending time with my family and our dog, Archie. We're learning to surf in the icy waters of Northern California. In the garage, I'm putting a BMW diesel in a 1972 International Scout.
 
-In the garage, I'm putting a BMW diesel in a 1972 International Scout.
-
-If you're working on something similar, I'd love to [compare notes on LinkedIn](https://www.linkedin.com/in/malone-jon/).
+If you're working on something similar, I'd love to [compare notes - let's connect](https://www.linkedin.com/in/malone-jon/).
