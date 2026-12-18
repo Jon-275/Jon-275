@@ -8,7 +8,7 @@ Here are a few things I've been working on lately.
 
 - **GTM Toolkit** — Do we need to hire more reps, or do we need to take a closer look at the deals in the forecast?
 - **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — If we build a data center, what do we need to charge per GPU hour and how busy do we need to keep those GPUs to make it worthwhile?
-- **[Financial Model](https://jon-275.github.io/financial-model/)** — If I retired a couple of years earlier, how much would I need to adjust my spending?
+- **[Financial Model](https://jon-275.github.io/financial-model/)** — How do market returns and retirement spending impact your plans?
 - **[Dev Loop](https://github.com/Jon-275/dev-loop)** — How do I get Codex and Claude Code to follow the same rules when they're working on the same project?
 - **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — Can I pull several years of financial data from a company's SEC filings without going through each 10-K by hand?
 
