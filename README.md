@@ -14,6 +14,6 @@ Here are a few things I've been working on lately.
 
 ---
 
-Outside of work I enjoy spending time with my family and our dog, Archie and working on my 72 Scout.
+Outside of work I enjoy spending time with my family, our dog, Archie and working on my '72 Scout.
 
 If you're working on something similar, I'd love to compare notes - [let's connect](https://www.linkedin.com/in/malone-jon/).
