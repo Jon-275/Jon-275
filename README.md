@@ -14,6 +14,6 @@ Here are a few things I've been working on lately.
 
 ---
 
-Outside of work I enjoy spending time with my family and our dog, Archie. We're learning to surf in the icy waters of Northern California. In the garage, I'm putting a BMW diesel in a 1972 International Scout.
+Outside of work I enjoy spending time with my family and our dog, Archie and working on my 72 Scout.
 
 If you're working on something similar, I'd love to compare notes - [let's connect](https://www.linkedin.com/in/malone-jon/).
