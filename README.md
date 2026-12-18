@@ -1,20 +1,18 @@
 # Hi, I'm Jon
 
-I spent much of my career at Oracle leading business operations, finance and analytics teams. I still like to build the models myself.
+I spent much of my career at Oracle leading business operations, finance and analytics teams. One of the things I enjoyed most was getting to build the models myself.
 
-I built Oracle's global sales capacity model to help figure out how many people we needed to hire to hit our growth targets. A hundred new reps in January and a hundred in October look the same on a year-end staffing report. They don't look the same in a sales forecast.
+I built a sales capacity model for Oracle to help figure out how many salespeople we needed to hire around the world to meet our growth targets. Hiring 100 reps in January or 100 in October gets you to the same headcount at the end of the year. It makes a big difference in how much you can sell that year.
 
-I'm working on some of those same questions in **GTM Toolkit**. In one example, a fictional sales team is staffed to come within $31,250 of its quarterly target, but the forecast is $485,000 short. Before hiring another rep, I'd take a closer look at two deals that have already slipped twice.
+## What I'm working on
 
-## Other projects
+Here are a few of the questions I've been spending time on lately.
 
-I built a [data center financial model](https://jon-275.github.io/datacenter-cloud-model/) to see how much of the return depends on keeping expensive chips busy. You can try different prices per chip-hour and see how much equity you'd need if utilization drops.
-
-My [retirement planner](https://jon-275.github.io/financial-model/) is an Excel workbook. You can do things like move your retirement date up a couple of years and see how that affects what you can spend.
-
-[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli) started as part of GTM Toolkit and lets you search public datasets and SEC filings.
-
-[Dev Loop](https://github.com/Jon-275/dev-loop) lets me use the same code review rules across different AI coding agents.
+- **GTM Toolkit** — Do we need to hire more reps, or do we need to take a closer look at the deals in the forecast?
+- **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — If we build a data center, what do we need to charge per GPU hour and how busy do we need to keep those GPUs to make it worthwhile?
+- **[Financial Model](https://jon-275.github.io/financial-model/)** — If I retired a couple of years earlier, how much would I need to adjust my spending?
+- **[Dev Loop](https://github.com/Jon-275/dev-loop)** — How do I get Codex and Claude Code to follow the same rules when they're working on the same project?
+- **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — Can I pull several years of financial data from a company's SEC filings without going through each 10-K by hand?
 
 ## Outside of work
 
