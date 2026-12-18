@@ -1,29 +1,25 @@
 # Hi, I'm Jon
 
-I've always enjoyed figuring out how things work and building things myself.
+I spent much of my career at Oracle leading business operations, finance and analytics teams. I still like to build the models myself.
 
-I've spent much of my career at Oracle leading business operations, finance and analytics teams. Along the way, I developed a particular interest in the engineering behind analytics and machine learning, and how to use them to make better business decisions.
+I built Oracle's global sales capacity model to help figure out how many people we needed to hire to hit our growth targets. A hundred new reps in January and a hundred in October look the same on a year-end staffing report. They don't look the same in a sales forecast.
 
-One of the things I enjoy most about the recent advances in AI is how much easier it's become to take an idea, explore it and build something useful.
+I'm working on some of those same questions in **GTM Toolkit**. In one example, a fictional sales team is staffed to come within $31,250 of its quarterly target, but the forecast is $485,000 short. Before hiring another rep, I'd take a closer look at two deals that have already slipped twice.
 
-## What I'm working on
+## Other projects
 
-Most of my projects start with a question I'm interested in answering.
+I built a [data center financial model](https://jon-275.github.io/datacenter-cloud-model/) to see how much of the return depends on keeping expensive chips busy. You can try different prices per chip-hour and see how much equity you'd need if utilization drops.
 
-- **GTM Toolkit** — How can we make better decisions about where to invest in sales capacity, which customers to prioritize and how to forecast growth?
-- **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — What does it actually cost to build and operate AI infrastructure, and what needs to be true to earn an attractive return?
-- **[Financial Model](https://jon-275.github.io/financial-model/)** — How do investment decisions, taxes, spending and market performance affect retirement planning?
-- **[Dev Loop](https://github.com/Jon-275/dev-loop)** — How can we improve the quality and consistency of software development with AI coding agents?
-- **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — How can we make public data easier to find, access and use?
+My [retirement planner](https://jon-275.github.io/financial-model/) is an Excel workbook. You can do things like move your retirement date up a couple of years and see how that affects what you can spend.
 
-## Outside of software
+[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli) started as part of GTM Toolkit and lets you search public datasets and SEC filings.
+
+[Dev Loop](https://github.com/Jon-275/dev-loop) lets me use the same code review rules across different AI coding agents.
+
+## Outside of work
 
 I enjoy spending time with my family and our dog, Archie. We're learning to surf in the icy waters of Northern California.
 
-I also enjoy automotive engineering and fabrication. My current garage project is converting a 1972 International Scout to BMW diesel power.
+In the garage, I'm putting a BMW diesel in a 1972 International Scout.
 
-## Let's connect
-
-I'm always interested in comparing notes with people working on similar problems.
-
-[LinkedIn](https://www.linkedin.com/in/malone-jon/)
+If you're working on something similar, I'd love to [compare notes on LinkedIn](https://www.linkedin.com/in/malone-jon/).
