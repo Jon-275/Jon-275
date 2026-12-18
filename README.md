@@ -1,5 +1,3 @@
-# Hi, I'm Jon
-
 I spent much of my career at Oracle leading business operations, finance and analytics teams. One of the things I enjoyed most was getting to build the models myself.
 
 I built a sales capacity model for Oracle to help figure out how many salespeople we needed to hire around the world to meet our growth targets. Hiring 100 reps in January or 100 in October gets you to the same headcount at the end of the year. It makes a big difference in how much you can sell that year.
