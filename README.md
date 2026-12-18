@@ -14,6 +14,6 @@ My current projects reflect my interests in enterprise software, artificial inte
 
 ## Other interests
 
-Outside of work, I enjoy automotive engineering, fabrication and building things. My current projects include a mid-engine Corvair and a diesel-powered International Scout.
+Outside of work, I enjoy automotive engineering, fabrication and building things. I'm currently building a diesel-powered International Scout.
 
 [LinkedIn](https://www.linkedin.com/in/malone-jon/)
