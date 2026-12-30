@@ -6,9 +6,10 @@ One of the things I enjoy most about the recent advances in AI is how much easie
 
 Here are a few things I've been working on lately.
 
-- **GTM Toolkit** — Do we need to hire more reps, or do we need to take a closer look at the deals in the forecast?
-- **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — If we build a data center, what do we need to charge per GPU hour and how busy do we need to keep those GPUs to make it worthwhile?
-- **[Financial Model](https://jon-275.github.io/financial-model/)** — How do market returns and retirement spending impact your plans?
+- **[ML Framework](https://github.com/Jon-275/ml-framework)** — We already have a rule for flagging customers who might not renew. Can a model do better?
+- **GTM Toolkit** — If two of our biggest deals have slipped twice, how much of the forecast can we still count on?
+- **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — Could I retire two years earlier and still cover my expenses if market returns fall short?
+- **[Data Center, Cloud & Compute Financial Model](https://jon-275.github.io/datacenter-cloud-model/)** — What do we need to charge per GPU hour to make building our own data center worthwhile?
 - **[Dev Loop](https://github.com/Jon-275/dev-loop)** — How do I get Codex and Claude Code to follow the same rules when they're working on the same project?
 - **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — Can I pull several years of financial data from a company's SEC filings without going through each 10-K by hand?
 
