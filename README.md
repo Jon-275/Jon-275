@@ -21,7 +21,7 @@ This Excel model projects annual cash flow and portfolio balances, accounting fo
 This command-line tool searches federal and California data catalogs, downloads datasets and retrieves financial figures from SEC filings. Each figure includes its reporting period, units and a reference to the original filing.
 
 **[Dev Loop](https://github.com/Jon-275/dev-loop)** — *How can teams maintain consistent coding standards across multiple AI coding tools?*<br>
-Dev Loop lets teams define project rules once and apply them across tools like Codex and Claude Code. It runs automated tests and flags unresolved review issues before changes are merged.
+Dev Loop lets teams define project rules once and apply them across Codex, Claude Code, Gemini CLI, Antigravity CLI, Cursor and GitHub Copilot. It runs automated tests and flags unresolved review issues before changes are merged.
 
 ---
 
