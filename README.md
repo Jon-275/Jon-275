@@ -1,6 +1,4 @@
-I've spent much of my career at Oracle leading business operations, finance and analytics teams. When I review a forecast, I want to know which assumptions matter most and what would change my recommendation.
-
-The projects here range from financial models in Excel to machine learning tools in Python. I use AI to help write, test and review the code.
+I've spent much of my career at Oracle leading business operations, finance and analytics teams. Along the way, I developed an interest in the engineering behind analytics and machine learning - AI has made that easier and helped turn ideas into working tools.
 
 Recent projects:
 
