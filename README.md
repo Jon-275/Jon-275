@@ -17,8 +17,8 @@ The Excel model projects cash flow and returns over 10 years for a single site o
 **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — *How well does a retirement plan hold up across different market conditions?*<br>
 This Excel model projects annual cash flow and portfolio balances, accounting for Social Security, healthcare costs and taxes. The tool compares fixed and flexible spending across up to 1,000 market simulations and shows how often each plan falls short.
 
-**[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — *Can I pull five years of financial data without reading through each 10-K by hand?*<br>
-This command-line tool searches public datasets and SEC filings. It can retrieve [a company's reported assets](https://github.com/Jon-275/government-data-pp-cli#company-financial-fact) by period and identify the source filing for each figure.
+**[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — *How can analysts gather public data for a financial model and verify where the numbers came from?*<br>
+This command-line tool searches federal and California data catalogs, downloads datasets and retrieves financial figures from SEC filings. Each figure includes its reporting period, units and a reference to the original filing.
 
 **[Dev Loop](https://github.com/Jon-275/dev-loop)** — *How do I get Codex and Claude Code to follow the same rules when they're working on the same project?*<br>
 Dev Loop gives coding agents a shared set of project rules and automates [testing and review](https://github.com/Jon-275/dev-loop/blob/main/docs/checks.md) before code changes are accepted.
