@@ -6,23 +6,16 @@ What I enjoy about working with AI is how quickly I can go from asking a questio
 
 Recent projects:
 
-### Sales planning and analytics
-
-**GTM Toolkit** — *Do we need to hire more reps, or do we need to take a closer look at the deals in the forecast?*<br>
-I built a toolkit for Sales and Finance to compare sales capacity, pipeline and actual bookings. In one fictional example, the staffing plan falls about $31,000 short of a $2.5 million target, but the weighted forecast falls $485,000 short. Before adding headcount, I'd look at the two deals totaling $900,000 that have already slipped twice.
+**GTM Toolkit** — Coming soon.
 
 **[ML Framework](https://github.com/Jon-275/ml-framework)** — *Which does a better job of predicting renewals, a simple rule or a machine learning model?*<br>
 I built a Python framework to test both approaches on the same accounts. The [renewal example](https://github.com/Jon-275/ml-framework/blob/main/docs/models.md) shows how to evaluate the model on 300 simulated accounts it didn't see during training.
-
-### Financial modeling
 
 **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — *How much more equity would we need if GPU rental rates and utilization fell short of plan?*<br>
 My Excel model compares the financing needs and potential returns of building a data center or leasing space in one. In this [sample deal](https://jon-275.github.io/datacenter-cloud-model/guides/getting-started.html), the downside case also factors in higher costs. Together, those changes add $451 million to the equity required.
 
 **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — *Would a family's savings still cover its planned expenses if annual returns averaged 5% instead of 7%?*<br>
 I built a scenario planning model in Excel to test how changes in investment returns, taxes and spending affect long-term cash flow. The [sample report](https://jon-275.github.io/portfolio-workbench/downloads/retirement-plan-example.pdf) shows whether income and savings cover expenses and when a shortfall might occur.
-
-### Data and software tools
 
 **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — *Can I pull five years of financial data without reading through each 10-K by hand?*<br>
 This command-line tool searches public datasets and SEC filings. I can [pull a company's reported assets](https://github.com/Jon-275/government-data-pp-cli#company-financial-fact) by period and trace each figure back to the filing it came from.
