@@ -15,7 +15,7 @@ A reusable Python engine supporting classification, regression, clustering and t
 The Excel model projects cash flow and returns over 10 years for a single site or a portfolio. Examples show how pricing, utilization, power costs and financing affect the economics of leasing space, renting out GPUs and selling AI services by the token.
 
 **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — *How well does a retirement plan hold up across different market conditions?*<br>
-This Excel model projects annual cash flow and portfolio balances, accounting for Social Security, healthcare costs and taxes. The [sample report](https://jon-275.github.io/portfolio-workbench/downloads/retirement-plan-example.pdf) compares fixed and flexible spending across 1,000 market simulations and shows how often each plan falls short.
+This Excel model projects annual cash flow and portfolio balances, accounting for Social Security, healthcare costs and taxes. The tool compares fixed and flexible spending across up to 1,000 market simulations and shows how often each plan falls short.
 
 **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — *Can I pull five years of financial data without reading through each 10-K by hand?*<br>
 This command-line tool searches public datasets and SEC filings. It can retrieve [a company's reported assets](https://github.com/Jon-275/government-data-pp-cli#company-financial-fact) by period and identify the source filing for each figure.
