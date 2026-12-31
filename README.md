@@ -2,7 +2,9 @@ I've always enjoyed figuring out how things work and building.
 
 I've spent much of my career at Oracle leading business operations, finance and analytics teams. Along the way, I developed an interest in the engineering behind analytics and machine learning, and how to use them to make better business decisions.
 
-What I enjoy about working with AI is how quickly I can go from asking a question to building a tool to help answer it. Here are a few examples.
+What I enjoy about working with AI is how quickly I can go from asking a question to building a tool to help answer it.
+
+Recent projects:
 
 ### Sales planning and analytics
 
