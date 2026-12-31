@@ -8,20 +8,20 @@ Recent projects:
 
 **GTM Toolkit** — Coming soon.
 
-**[ML Framework](https://github.com/Jon-275/ml-framework)** — *Which does a better job of predicting renewals, a simple rule or a machine learning model?*<br>
-I built a Python framework to test both approaches on the same accounts. The [renewal example](https://github.com/Jon-275/ml-framework/blob/main/docs/models.md) shows how to evaluate the model on 300 simulated accounts it didn't see during training.
+**[ML Framework](https://github.com/Jon-275/ml-framework)** — *How can we test different machine learning algorithms without starting from scratch on every project?*<br>
+ML Framework is a reusable Python engine for training, evaluating and running models. The same workflow supports [different algorithms](https://github.com/Jon-275/ml-framework/blob/main/docs/design.md) for predicting renewals, estimating costs and forecasting demand.
 
-**[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — *How much more equity would we need if GPU rental rates and utilization fell short of plan?*<br>
-My Excel model compares the financing needs and potential returns of building a data center or leasing space in one. In this [sample deal](https://jon-275.github.io/datacenter-cloud-model/guides/getting-started.html), the downside case also factors in higher costs. Together, those changes add $451 million to the equity required.
+**[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — *What drives the return on a data center investment?*<br>
+The Excel model projects cash flow and returns over 10 years for a single site or a portfolio. [Five examples](https://jon-275.github.io/datacenter-cloud-model/explorer.html) show how pricing, utilization, power costs and financing affect the economics of leasing space, renting out GPUs and selling AI services by the token.
 
 **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — *Would a family's savings still cover its planned expenses if annual returns averaged 5% instead of 7%?*<br>
-I built a scenario planning model in Excel to test how changes in investment returns, taxes and spending affect long-term cash flow. The [sample report](https://jon-275.github.io/portfolio-workbench/downloads/retirement-plan-example.pdf) shows whether income and savings cover expenses and when a shortfall might occur.
+PortfolioWorkbench is a scenario planning tool for Excel. It compares long-term cash flow as investment returns, taxes and spending change. The [sample report](https://jon-275.github.io/portfolio-workbench/downloads/retirement-plan-example.pdf) identifies when income and savings might fall short of expenses.
 
 **[Government Data CLI](https://github.com/Jon-275/government-data-pp-cli)** — *Can I pull five years of financial data without reading through each 10-K by hand?*<br>
-This command-line tool searches public datasets and SEC filings. I can [pull a company's reported assets](https://github.com/Jon-275/government-data-pp-cli#company-financial-fact) by period and trace each figure back to the filing it came from.
+This command-line tool searches public datasets and SEC filings. It can retrieve [a company's reported assets](https://github.com/Jon-275/government-data-pp-cli#company-financial-fact) by period and identify the source filing for each figure.
 
 **[Dev Loop](https://github.com/Jon-275/dev-loop)** — *How do I get Codex and Claude Code to follow the same rules when they're working on the same project?*<br>
-I put the rules in one place and automated the [checks](https://github.com/Jon-275/dev-loop/blob/main/docs/checks.md) so I can see which tests ran and what still needs review before accepting a change.
+Dev Loop gives coding agents a shared set of project rules and automates [testing and review](https://github.com/Jon-275/dev-loop/blob/main/docs/checks.md) before code changes are accepted.
 
 ---
 
