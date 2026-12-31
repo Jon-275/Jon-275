@@ -1,4 +1,4 @@
-I've always enjoyed figuring out how things work and building things myself.
+I've always enjoyed figuring out how things work and building.
 
 I've spent much of my career at Oracle leading business operations, finance and analytics teams. Along the way, I developed an interest in the engineering behind analytics and machine learning, and how to use them to make better business decisions.
 
