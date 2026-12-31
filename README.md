@@ -12,7 +12,7 @@ Recent projects:
 A reusable Python engine supporting classification, regression, clustering and time-series forecasting. Provides a consistent process for training, evaluating and comparing models across projects.
 
 **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — *What drives the return on a data center investment?*<br>
-The Excel model projects cash flow and returns over 10 years for a single site or a portfolio. Five examples show how pricing, utilization, power costs and financing affect the economics of leasing space, renting out GPUs and selling AI services by the token.
+The Excel model projects cash flow and returns over 10 years for a single site or a portfolio. Examples show how pricing, utilization, power costs and financing affect the economics of leasing space, renting out GPUs and selling AI services by the token.
 
 **[PortfolioWorkbench](https://jon-275.github.io/portfolio-workbench/)** — *Would a family's savings still cover its planned expenses if annual returns averaged 5% instead of 7%?*<br>
 PortfolioWorkbench is a scenario planning tool for Excel. It compares long-term cash flow as investment returns, taxes and spending change. The [sample report](https://jon-275.github.io/portfolio-workbench/downloads/retirement-plan-example.pdf) identifies when income and savings might fall short of expenses.
