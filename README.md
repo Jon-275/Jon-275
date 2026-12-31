@@ -8,8 +8,8 @@ Recent projects:
 
 **GTM Toolkit** — Coming soon.
 
-**[ML Framework](https://github.com/Jon-275/ml-framework)** — *How can we test different machine learning algorithms without starting from scratch on every project?*<br>
-ML Framework is a reusable Python engine for training, evaluating and running models. The same workflow supports [different algorithms](https://github.com/Jon-275/ml-framework/blob/main/docs/design.md) for predicting renewals, estimating costs and forecasting demand.
+**[ML Framework](https://github.com/Jon-275/ml-framework)** — *How can we apply machine learning across different business problems without starting from scratch each time?*<br>
+A reusable Python engine supporting classification, regression, clustering and time-series forecasting. Provides a consistent process for training, evaluating and comparing models across projects.
 
 **[Data Center & Cloud Economics](https://jon-275.github.io/datacenter-cloud-model/)** — *What drives the return on a data center investment?*<br>
 The Excel model projects cash flow and returns over 10 years for a single site or a portfolio. [Five examples](https://jon-275.github.io/datacenter-cloud-model/explorer.html) show how pricing, utilization, power costs and financing affect the economics of leasing space, renting out GPUs and selling AI services by the token.
