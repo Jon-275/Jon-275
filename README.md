@@ -1,8 +1,6 @@
-I've always enjoyed figuring out how things work and building.
+I've spent much of my career at Oracle leading business operations, finance and analytics teams. When I review a forecast, I want to know which assumptions matter most and what would change my recommendation.
 
-I've spent much of my career at Oracle leading business operations, finance and analytics teams. Along the way, I developed an interest in the engineering behind analytics and machine learning, and how to use them to make better business decisions.
-
-What I enjoy about working with AI is how quickly I can go from asking a question to building a tool to help answer it.
+The projects here range from financial models in Excel to machine learning tools in Python. I use AI to help write, test and review the code.
 
 Recent projects:
 
